@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Теория поля и колебания · интерактивный гайд</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌀</text></svg>">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- KaTeX -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+
+  <!-- Local styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- React / Babel -->
+  <script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.development.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.development.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.29.0/babel.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- plain JS plot utilities -->
+  <script src="js/plot-utils.js?v=2"></script>
+
+  <!-- Babel JSX modules. ORDER MATTERS: a component must be defined before any
+       file that references it. viz-common first; then visualizations; then
+       chapters-core (boxes) before other chapter files; then viz-pages; app last. -->
+  <script type="text/babel" src="js/viz-common.jsx?v=2"></script>
+
+  <!-- visualizations (added per milestone) -->
+  <script type="text/babel" src="js/viz-effective-potential.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-rotating-pendulum.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-roly-poly.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-impulse-resonance.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-parametric-resonance.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-nonlinear-oscillator.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-normal-modes.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-chain-dispersion.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-diatomic-chain.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-hj-wavefronts.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-runge-lenz.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-delta-sequence.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-force-response.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-adiabatic-b.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-gradb-drift.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-radiation-belt.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-sine-gordon.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-born-infeld.jsx?v=2"></script>
+
+  <!-- Задание 2 визуализации -->
+  <script type="text/babel" src="js/viz-polarization.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-multipole-fields.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-dipole-radiation.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-image-dipole.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-rutherford.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-synchrotron.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-scattering.jsx?v=2"></script>
+  <script type="text/babel" src="js/viz-magnetic-lens.jsx?v=2"></script>
+
+  <!-- chapters -->
+  <script type="text/babel" src="js/chapters-core.jsx?v=2"></script>
+  <!-- Теория курса (глубокие теоретические главы) -->
+  <script type="text/babel" src="js/theory-map.jsx?v=2"></script>
+  <script type="text/babel" src="js/chapters-intro.jsx?v=2"></script>
+  <script type="text/babel" src="js/theory-osc.jsx?v=2"></script>
+  <script type="text/babel" src="js/theory-sr.jsx?v=2"></script>
+  <script type="text/babel" src="js/theory-em.jsx?v=2"></script>
+  <script type="text/babel" src="js/chapters-oscillations.jsx?v=2"></script>
+  <script type="text/babel" src="js/chapters-coupled.jsx?v=2"></script>
+  <script type="text/babel" src="js/chapters-hj-kepler.jsx?v=2"></script>
+  <script type="text/babel" src="js/chapters-distributions.jsx?v=2"></script>
+  <script type="text/babel" src="js/chapters-magnetic.jsx?v=2"></script>
+  <script type="text/babel" src="js/chapters-field.jsx?v=2"></script>
+
+  <!-- Задание 2: электродинамика -->
+  <script type="text/babel" src="js/z2-intro-static.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-intro-radiation.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-14-dipoles.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-15-quadrupole.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-16-expansion.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-17-pointmult.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-18-lens.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-19-radiation.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-20-polarization.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-21-image.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-22-rutherford.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-23-averaging.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-24-collision.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-25-spheroid.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-26-synchrotron.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-27-undulator.jsx?v=2"></script>
+  <script type="text/babel" src="js/z2-28-scattering.jsx?v=2"></script>
+
+  <!-- pages + app -->
+  <script type="text/babel" src="js/viz-pages.jsx?v=2"></script>
+  <script type="text/babel" src="js/app.jsx?v=2"></script>
+</body>
+</html>
